@@ -14,11 +14,11 @@ x install yt-dlp
 
 ## Code insight
 
-Total: **218,838** lines of code across **1131** files in the top 5 languages.
+Total: **218,865** lines of code across **1131** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 216,919 | 5,611 | 24,957 | 1123 |
+| Python | 216,946 | 5,622 | 24,961 | 1123 |
 | Json | 572 | 0 | 0 | 3 |
 | Toml | 457 | 0 | 30 | 1 |
 | JavaScript | 374 | 12 | 0 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2026.11.23` (2026-11-23)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-05
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 212,687 · **Forks**: 18,871 · **Open issues**: 12,352 · **Contributors**: 1,538
+- **Stars**: 212,980 · **Forks**: 18,908 · **Open issues**: 12,356 · **Contributors**: 1,538
 
 ## Totals (cumulative)
 
-- **Releases**: 139 · **Merged PRs**: 3542 · **Open PRs**: 675 · **Closed issues**: 10262 · **Open issues**: 2090 · **Commits**: 24102
+- **Releases**: 139 · **Merged PRs**: 3546 · **Open PRs**: 675 · **Closed issues**: 10264 · **Open issues**: 2092 · **Commits**: 24106
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 31 | 25 | 66 | 39 | 68 |
-| last60d | 2026-10-05 | 3 | 73 | 64 | 134 | 83 | 106 |
-| 90d | 2026-09-05 | 3 | 92 | 81 | 202 | 124 | 119 |
-| last180d | 2026-06-07 | 6 | 213 | 151 | 517 | 249 | 298 |
-| 360d | 2025-12-09 | 13 | 427 | 291 | 1317 | 497 | 513 |
-| last720d | 2024-12-14 | 40 | 1083 | 476 | 3214 | 928 | 1188 |
+| 30d | 2026-11-05 | 1 | 33 | 25 | 67 | 41 | 72 |
+| last60d | 2026-10-06 | 3 | 77 | 64 | 135 | 85 | 110 |
+| 90d | 2026-09-06 | 3 | 95 | 79 | 200 | 123 | 123 |
+| last180d | 2026-06-08 | 6 | 215 | 151 | 519 | 251 | 302 |
+| 360d | 2025-12-10 | 13 | 431 | 291 | 1316 | 497 | 517 |
+| last720d | 2024-12-15 | 40 | 1082 | 475 | 3214 | 928 | 1192 |
 
 ## Release assets
 
@@ -94,25 +94,6 @@ Lowest-scoring checks:
 | [yt-dlp_x86.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_x86.exe) | 17.8 MiB | `other` |
 | [_update_spec](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/_update_spec) | 2.7 KiB | `other` |
 
-## Distribution status
-
-Reported by **263** distros on [repology.org](https://repology.org/project/yt-dlp). **81** are ✅ on the latest upstream release, **147** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2026.11.23` | ✅ latest |
-| Debian 14 | `2026.11.23` | ✅ latest |
-| Debian 13 | `2025.04.30` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2026.03.17` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2024.04.09` | ⚠️ outdated |
-| Arch | `2026.11.23` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `2026.10.21` | ⚠️ outdated |
-| Nix unstable | `2026.11.23` | ✅ latest |
-| Void | `2026.11.23` | ✅ latest |
-| Alpine edge | `2026.11.23` | ✅ latest |
-| openSUSE Tumbleweed | `2026.11.23` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for yt-dlp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `yt-dlp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -122,4 +103,4 @@ Install metadata for yt-dlp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:54:39Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:24:37Z._
