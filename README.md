@@ -14,14 +14,14 @@ x install yt-dlp
 
 ## Code insight
 
-Total: **218,865** lines of code across **1131** files in the top 5 languages.
+Total: **219,406** lines of code across **1132** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 216,946 | 5,622 | 24,961 | 1123 |
+| Python | 217,121 | 5,630 | 24,974 | 1124 |
+| JavaScript | 740 | 21 | 9 | 3 |
 | Json | 572 | 0 | 0 | 3 |
 | Toml | 457 | 0 | 30 | 1 |
-| JavaScript | 374 | 12 | 0 | 3 |
 | Makefile | 199 | 6 | 34 | 1 |
 
 ## OpenSSF Scorecard
@@ -42,57 +42,57 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2026.11.23` (2026-11-23)
-- **Last commit**: 2026-12-05
+- **Latest**: `2026.12.06` (2026-12-06)
+- **Last commit**: 2026-12-06
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 212,980 · **Forks**: 18,908 · **Open issues**: 12,356 · **Contributors**: 1,538
+- **Stars**: 213,245 · **Forks**: 18,941 · **Open issues**: 12,358 · **Contributors**: 1,541
 
 ## Totals (cumulative)
 
-- **Releases**: 139 · **Merged PRs**: 3546 · **Open PRs**: 675 · **Closed issues**: 10264 · **Open issues**: 2092 · **Commits**: 24106
+- **Releases**: 140 · **Merged PRs**: 3558 · **Open PRs**: 665 · **Closed issues**: 10270 · **Open issues**: 2088 · **Commits**: 24119
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 33 | 25 | 67 | 41 | 72 |
-| last60d | 2026-10-06 | 3 | 77 | 64 | 135 | 85 | 110 |
-| 90d | 2026-09-06 | 3 | 95 | 79 | 200 | 123 | 123 |
-| last180d | 2026-06-08 | 6 | 215 | 151 | 519 | 251 | 302 |
-| 360d | 2025-12-10 | 13 | 431 | 291 | 1316 | 497 | 517 |
-| last720d | 2024-12-15 | 40 | 1082 | 475 | 3214 | 928 | 1192 |
+| 30d | 2026-11-06 | 2 | 41 | 19 | 63 | 41 | 88 |
+| last60d | 2026-10-07 | 4 | 87 | 55 | 136 | 82 | 124 |
+| 90d | 2026-09-07 | 4 | 105 | 70 | 202 | 119 | 139 |
+| last180d | 2026-06-09 | 7 | 226 | 139 | 521 | 245 | 279 |
+| 360d | 2025-12-11 | 14 | 441 | 279 | 1316 | 493 | 529 |
+| last720d | 2024-12-16 | 41 | 1094 | 465 | 3216 | 923 | 1200 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [SHA2-256SUMS](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/SHA2-256SUMS) | 1.6 KiB | `other` |
-| [SHA2-256SUMS.sig](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/SHA2-256SUMS.sig) | 566 B | `other` |
-| [SHA2-512SUMS](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/SHA2-512SUMS) | 2.7 KiB | `other` |
-| [SHA2-512SUMS.sig](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/SHA2-512SUMS.sig) | 566 B | `other` |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp) | 2.9 MiB | `other` |
-| [yt-dlp.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe) | 22.5 MiB | `other` |
-| [yt-dlp.tar.gz](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.tar.gz) | 5.7 MiB | `native/unknown` |
-| [yt-dlp_arm64.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_arm64.exe) | 21.8 MiB | `other` |
-| [yt-dlp_linux](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_linux) | 39.3 MiB | `other` |
-| [yt-dlp_linux.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_linux.zip) | 39.3 MiB | `other` |
-| [yt-dlp_linux_aarch64](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_linux_aarch64) | 38.9 MiB | `native/linux/arm64` |
-| [yt-dlp_linux_aarch64.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_linux_aarch64.zip) | 39.0 MiB | `native/linux/arm64` |
-| [yt-dlp_linux_armv7l.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_linux_armv7l.zip) | 37.5 MiB | `native/linux/arm` |
-| [yt-dlp_macos](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_macos) | 35.7 MiB | `native/darwin/x64` |
-| [yt-dlp_macos.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_macos.zip) | 51.7 MiB | `native/darwin/x64` |
-| [yt-dlp_musllinux](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_musllinux) | 39.3 MiB | `other` |
-| [yt-dlp_musllinux.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_musllinux.zip) | 39.5 MiB | `other` |
-| [yt-dlp_musllinux_aarch64](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_musllinux_aarch64) | 38.7 MiB | `native/linux/arm64/musl` |
-| [yt-dlp_musllinux_aarch64.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_musllinux_aarch64.zip) | 38.8 MiB | `native/linux/arm64/musl` |
-| [yt-dlp_win.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_win.zip) | 22.8 MiB | `other` |
-| [yt-dlp_win_arm64.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_win_arm64.zip) | 22.1 MiB | `other` |
-| [yt-dlp_win_x86.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_win_x86.zip) | 17.9 MiB | `other` |
-| [yt-dlp_x86.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_x86.exe) | 17.8 MiB | `other` |
-| [_update_spec](https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/_update_spec) | 2.7 KiB | `other` |
+| [SHA2-256SUMS](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/SHA2-256SUMS) | 1.6 KiB | `other` |
+| [SHA2-256SUMS.sig](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/SHA2-256SUMS.sig) | 566 B | `other` |
+| [SHA2-512SUMS](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/SHA2-512SUMS) | 2.7 KiB | `other` |
+| [SHA2-512SUMS.sig](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/SHA2-512SUMS.sig) | 566 B | `other` |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp) | 2.9 MiB | `other` |
+| [yt-dlp.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe) | 22.5 MiB | `other` |
+| [yt-dlp.tar.gz](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.tar.gz) | 5.8 MiB | `native/unknown` |
+| [yt-dlp_arm64.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_arm64.exe) | 21.8 MiB | `other` |
+| [yt-dlp_linux](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux) | 39.2 MiB | `other` |
+| [yt-dlp_linux.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux.zip) | 39.3 MiB | `other` |
+| [yt-dlp_linux_aarch64](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux_aarch64) | 38.9 MiB | `native/linux/arm64` |
+| [yt-dlp_linux_aarch64.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux_aarch64.zip) | 38.9 MiB | `native/linux/arm64` |
+| [yt-dlp_linux_armv7l.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux_armv7l.zip) | 37.5 MiB | `native/linux/arm` |
+| [yt-dlp_macos](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_macos) | 35.8 MiB | `native/darwin/x64` |
+| [yt-dlp_macos.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_macos.zip) | 51.7 MiB | `native/darwin/x64` |
+| [yt-dlp_musllinux](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_musllinux) | 39.3 MiB | `other` |
+| [yt-dlp_musllinux.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_musllinux.zip) | 39.4 MiB | `other` |
+| [yt-dlp_musllinux_aarch64](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_musllinux_aarch64) | 38.6 MiB | `native/linux/arm64/musl` |
+| [yt-dlp_musllinux_aarch64.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_musllinux_aarch64.zip) | 38.7 MiB | `native/linux/arm64/musl` |
+| [yt-dlp_win.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_win.zip) | 22.8 MiB | `other` |
+| [yt-dlp_win_arm64.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_win_arm64.zip) | 22.1 MiB | `other` |
+| [yt-dlp_win_x86.zip](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_win_x86.zip) | 17.9 MiB | `other` |
+| [yt-dlp_x86.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_x86.exe) | 17.8 MiB | `other` |
+| [_update_spec](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/_update_spec) | 2.7 KiB | `other` |
 
 ## Improve this data
 
@@ -103,4 +103,4 @@ Install metadata for yt-dlp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:24:37Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:11:18Z._
