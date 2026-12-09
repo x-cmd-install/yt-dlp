@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 213,827 · **Forks**: 19,021 · **Open issues**: 12,365 · **Contributors**: 1,541
+- **Stars**: 214,121 · **Forks**: 19,059 · **Open issues**: 12,370 · **Contributors**: 1,541
 
 ## Totals (cumulative)
 
-- **Releases**: 140 · **Merged PRs**: 3569 · **Open PRs**: 659 · **Closed issues**: 10284 · **Open issues**: 2081 · **Commits**: 24130
+- **Releases**: 140 · **Merged PRs**: 3569 · **Open PRs**: 658 · **Closed issues**: 10287 · **Open issues**: 2083 · **Commits**: 24130
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 48 | 19 | 70 | 35 | 99 |
-| last60d | 2026-10-09 | 4 | 93 | 52 | 145 | 77 | 135 |
-| 90d | 2026-09-09 | 4 | 112 | 70 | 206 | 109 | 150 |
-| last180d | 2026-06-11 | 6 | 227 | 133 | 527 | 239 | 290 |
-| 360d | 2025-12-13 | 14 | 446 | 275 | 1322 | 487 | 540 |
-| last720d | 2024-12-18 | 41 | 1105 | 458 | 3217 | 915 | 1211 |
+| 30d | 2026-11-09 | 2 | 48 | 19 | 68 | 36 | 99 |
+| last60d | 2026-10-10 | 4 | 92 | 50 | 145 | 78 | 135 |
+| 90d | 2026-09-10 | 4 | 112 | 68 | 205 | 109 | 150 |
+| last180d | 2026-06-12 | 6 | 225 | 130 | 528 | 240 | 290 |
+| 360d | 2025-12-14 | 14 | 445 | 273 | 1320 | 489 | 540 |
+| last720d | 2024-12-19 | 41 | 1105 | 457 | 3217 | 915 | 1211 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for yt-dlp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:47:23Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:00:43Z._
