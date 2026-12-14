@@ -14,14 +14,14 @@ x install yt-dlp
 
 ## Code insight
 
-Total: **219,765** lines of code across **1133** files in the top 5 languages.
+Total: **219,824** lines of code across **1133** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 217,480 | 5,641 | 25,014 | 1125 |
+| Python | 217,538 | 5,651 | 25,014 | 1125 |
 | JavaScript | 740 | 21 | 9 | 3 |
 | Json | 572 | 0 | 0 | 3 |
-| Toml | 457 | 0 | 30 | 1 |
+| Toml | 458 | 0 | 30 | 1 |
 | Makefile | 199 | 6 | 34 | 1 |
 
 ## OpenSSF Scorecard
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 215,137 · **Forks**: 19,134 · **Open issues**: 12,390 · **Contributors**: 1,543
+- **Stars**: 215,436 · **Forks**: 19,161 · **Open issues**: 12,393 · **Contributors**: 1,543
 
 ## Totals (cumulative)
 
-- **Releases**: 141 · **Merged PRs**: 3586 · **Open PRs**: 656 · **Closed issues**: 10307 · **Open issues**: 2083 · **Commits**: 24148
+- **Releases**: 141 · **Merged PRs**: 3592 · **Open PRs**: 653 · **Closed issues**: 10313 · **Open issues**: 2080 · **Commits**: 24154
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 3 | 65 | 18 | 73 | 32 | 103 |
-| last60d | 2026-10-14 | 5 | 107 | 48 | 154 | 79 | 156 |
-| 90d | 2026-09-14 | 5 | 127 | 66 | 212 | 109 | 170 |
-| last180d | 2026-06-16 | 7 | 238 | 129 | 522 | 240 | 300 |
-| 360d | 2025-12-18 | 15 | 457 | 270 | 1320 | 485 | 549 |
-| last720d | 2024-12-23 | 42 | 1118 | 454 | 3216 | 910 | 1229 |
+| 30d | 2026-11-14 | 3 | 64 | 20 | 74 | 28 | 109 |
+| last60d | 2026-10-15 | 5 | 107 | 45 | 159 | 75 | 162 |
+| 90d | 2026-09-15 | 5 | 132 | 64 | 216 | 106 | 176 |
+| last180d | 2026-06-17 | 7 | 240 | 125 | 524 | 236 | 306 |
+| 360d | 2025-12-19 | 15 | 462 | 266 | 1322 | 481 | 555 |
+| last720d | 2024-12-24 | 41 | 1124 | 450 | 3217 | 906 | 1231 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for yt-dlp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:06:58Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:48:20Z._
