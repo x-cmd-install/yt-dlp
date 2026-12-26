@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1595,
       "digest": "sha256:5c7f6f4e4a3be743b9e3bbf13f46a281e8441b8d921a4c4a55d639c0849b4949",
-      "download_count": 1155900,
+      "download_count": 1237840,
       "created_at": "2026-12-13T00:16:35Z",
       "updated_at": "2026-12-13T00:16:35Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/SHA2-256SUMS"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:eb756259fbea358bf5f61b47b812dc03c6f00e9ebc1127f46df57fbe4ba04548",
-      "download_count": 267032,
+      "download_count": 282839,
       "created_at": "2026-12-13T00:16:35Z",
       "updated_at": "2026-12-13T00:16:35Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/SHA2-256SUMS.sig"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2811,
       "digest": "sha256:4729e3e37b871fd439172d89fba82049a47a5e31ed68c11526893dbf201a69d4",
-      "download_count": 2587,
+      "download_count": 2739,
       "created_at": "2026-12-13T00:16:35Z",
       "updated_at": "2026-12-13T00:16:35Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/SHA2-512SUMS"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:a87f01081216201ff35ea9a99b38b394c7c303243a70e16d13b979010fb28ef4",
-      "download_count": 1449,
+      "download_count": 1571,
       "created_at": "2026-12-13T00:16:35Z",
       "updated_at": "2026-12-13T00:16:35Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/SHA2-512SUMS.sig"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3080686,
       "digest": "sha256:64dc23fcd1838b1c085d20b4e60c63add7d8847f93348f58f28dc91ddf9a07cf",
-      "download_count": 1545252,
+      "download_count": 1663733,
       "created_at": "2026-12-13T00:16:35Z",
       "updated_at": "2026-12-13T00:16:36Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 23676803,
       "digest": "sha256:4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
-      "download_count": 1160739,
+      "download_count": 1243605,
       "created_at": "2026-12-13T00:16:36Z",
       "updated_at": "2026-12-13T00:16:37Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6048678,
       "digest": "sha256:8376e3b29d340851a8e17fe1d061dc78c9e9ff137f0e3bc21581105039acec25",
-      "download_count": 9093,
+      "download_count": 9783,
       "created_at": "2026-12-13T00:16:36Z",
       "updated_at": "2026-12-13T00:16:36Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 22899179,
       "digest": "sha256:3d672ebda85418e572033f6239c9f93f1c93b0db4f85460a84e62333e3e2a229",
-      "download_count": 7139,
+      "download_count": 7773,
       "created_at": "2026-12-13T00:16:36Z",
       "updated_at": "2026-12-13T00:16:37Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_arm64.exe"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 41443808,
       "digest": "sha256:57fb976d662123be366065e364f0f4a8924007c2988c7b1ca3b309201333cc7a",
-      "download_count": 343415,
+      "download_count": 370270,
       "created_at": "2026-12-13T00:16:36Z",
       "updated_at": "2026-12-13T00:16:38Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_linux"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 41508826,
       "digest": "sha256:37490532c844b62736f0625b355ef7af7f9006ffc7a7fcb51a4a0edd07294367",
-      "download_count": 29276,
+      "download_count": 33323,
       "created_at": "2026-12-13T00:16:36Z",
       "updated_at": "2026-12-13T00:16:39Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_linux.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 40853744,
       "digest": "sha256:13bfe554bc33a4c476a57f95484ddc3003a67d57381002ce2193005b84cbb81a",
-      "download_count": 24771,
+      "download_count": 26661,
       "created_at": "2026-12-13T00:16:37Z",
       "updated_at": "2026-12-13T00:16:39Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_linux_aarch64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 40894956,
       "digest": "sha256:e8d0d7891d24b558aa8d99bcd159b0bc9673c07c85c3fb3ba492df8ebae08d16",
-      "download_count": 4843,
+      "download_count": 5468,
       "created_at": "2026-12-13T00:16:37Z",
       "updated_at": "2026-12-13T00:16:39Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_linux_aarch64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 39917324,
       "digest": "sha256:ae920825cc2b69037fc362721f50d004a197aafd9a6ed06fe2ef6e7dc0920c72",
-      "download_count": 1436,
+      "download_count": 1553,
       "created_at": "2026-12-13T00:16:38Z",
       "updated_at": "2026-12-13T00:16:39Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_linux_armv7l.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 37929376,
       "digest": "sha256:1f5896e8d8f6a29c97ce1b9831923284cbe852d086a52b9d7286065e5bbed619",
-      "download_count": 155112,
+      "download_count": 165697,
       "created_at": "2026-12-13T00:16:38Z",
       "updated_at": "2026-12-13T00:16:40Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_macos"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 55660414,
       "digest": "sha256:29148ce37b511c90c7df1972b0c42746b20eef22dfc307224a1364ca3b5e1991",
-      "download_count": 99638,
+      "download_count": 105382,
       "created_at": "2026-12-13T00:16:39Z",
       "updated_at": "2026-12-13T00:16:41Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_macos.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 41543576,
       "digest": "sha256:ef3fa2279d4376927febe79aecae088d51b5ee45497c026f7cde650d3f0afbdc",
-      "download_count": 13218,
+      "download_count": 14259,
       "created_at": "2026-12-13T00:16:39Z",
       "updated_at": "2026-12-13T00:16:41Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_musllinux"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 41689429,
       "digest": "sha256:89b0837c112fc0edce8a4974a908b962215f3e5b4af0a168429203e4a26435e1",
-      "download_count": 2771,
+      "download_count": 3164,
       "created_at": "2026-12-13T00:16:39Z",
       "updated_at": "2026-12-13T00:16:42Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_musllinux.zip"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 40733016,
       "digest": "sha256:d9378bb91b2c318c166a5779cddc18a2e388652d8153d651726153e2635cbc7e",
-      "download_count": 1235,
+      "download_count": 1320,
       "created_at": "2026-12-13T00:16:40Z",
       "updated_at": "2026-12-13T00:16:41Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_musllinux_aarch64"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 40832907,
       "digest": "sha256:b440102989ccded30b1bcad18d29f5cec521c1f03af9abeb5480090e254f2d31",
-      "download_count": 1880,
+      "download_count": 2194,
       "created_at": "2026-12-13T00:16:41Z",
       "updated_at": "2026-12-13T00:16:42Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_musllinux_aarch64.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 23971608,
       "digest": "sha256:838224680e56894d2873fad6441c29a6f52641d96f7ecfd03dd3c799be53a9d7",
-      "download_count": 202330,
+      "download_count": 214443,
       "created_at": "2026-12-13T00:16:42Z",
       "updated_at": "2026-12-13T00:16:43Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_win.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 23269836,
       "digest": "sha256:90c1380673d50cf1e5d864328e04036c2199d08ea4205a165ddb386fa9364e1f",
-      "download_count": 2535,
+      "download_count": 2846,
       "created_at": "2026-12-13T00:16:42Z",
       "updated_at": "2026-12-13T00:16:43Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_win_arm64.zip"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 18756900,
       "digest": "sha256:20159f662f2f3b7a3d5571df665a67bb3364aef3a356874d83cb218e93671c2d",
-      "download_count": 6191,
+      "download_count": 6834,
       "created_at": "2026-12-13T00:16:42Z",
       "updated_at": "2026-12-13T00:16:43Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_win_x86.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 18644668,
       "digest": "sha256:297e4b4e86a1b7fe35c154b1391e99bca7e3025b7dd96afa9fca794389acc863",
-      "download_count": 68258,
+      "download_count": 71515,
       "created_at": "2026-12-13T00:16:42Z",
       "updated_at": "2026-12-13T00:16:44Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_x86.exe"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 2777,
       "digest": "sha256:4d4c9a13d84759f04e37e0b0440b9481ed0477408dfac6c5a83ad8cb76ef1818",
-      "download_count": 530206,
+      "download_count": 564621,
       "created_at": "2026-12-13T00:16:35Z",
       "updated_at": "2026-12-13T00:16:35Z",
       "browser_download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/_update_spec"
