@@ -48,22 +48,22 @@ x install yt-dlp
 
 ## 流行度
 
-- **Star**: 218,675 · **Fork**: 19,406 · **开放 issue**: 12,429 · **贡献者**: 1,541
+- **Star**: 218,958 · **Fork**: 19,439 · **开放 issue**: 12,432 · **贡献者**: 1,541
 
 ## 累计统计
 
-- **发布数**: 141 · **已合并 PR**: 3602 · **开放 PR**: 662 · **已关闭 issue**: 10338 · **开放 issue**: 2091 · **提交数**: 24164
+- **发布数**: 141 · **已合并 PR**: 3602 · **开放 PR**: 663 · **已关闭 issue**: 10338 · **开放 issue**: 2094 · **提交数**: 24164
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 47 | 23 | 60 | 33 | 69 |
-| last60d | 2026-10-28 | 3 | 84 | 44 | 142 | 72 | 138 |
-| 90d | 2026-09-28 | 5 | 128 | 71 | 211 | 106 | 175 |
-| last180d | 2026-06-30 | 7 | 222 | 124 | 505 | 238 | 259 |
-| 360d | 2026-01-01 | 15 | 445 | 270 | 1298 | 484 | 536 |
-| last720d | 2025-01-06 | 41 | 1119 | 452 | 3179 | 900 | 1240 |
+| 30d | 2026-11-28 | 2 | 47 | 23 | 58 | 34 | 69 |
+| last60d | 2026-10-29 | 3 | 82 | 45 | 139 | 75 | 138 |
+| 90d | 2026-09-29 | 5 | 128 | 72 | 211 | 107 | 175 |
+| last180d | 2026-07-01 | 7 | 221 | 124 | 502 | 239 | 259 |
+| 360d | 2026-01-02 | 15 | 444 | 271 | 1294 | 486 | 536 |
+| last720d | 2025-01-07 | 41 | 1118 | 452 | 3175 | 901 | 1240 |
 
 ## Release 资产
 
@@ -94,6 +94,25 @@ x install yt-dlp
 | [yt-dlp_x86.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_x86.exe) | 17.8 MiB | `other` |
 | [_update_spec](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/_update_spec) | 2.7 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/yt-dlp) 上共有 **270** 个发行版报告此项目。**90** 个 ✅ 已是最新上游版本，**144** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2026.12.12` | ✅ latest |
+| Debian 14 | `2026.12.12` | ✅ latest |
+| Debian 13 | `2025.04.30` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2026.03.17` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2024.04.09` | ⚠️ outdated |
+| Arch | `2026.12.12` | ✅ latest |
+| Homebrew | `2026.12.12` | ✅ latest |
+| Fedora rawhide | `2026.10.21` | ⚠️ outdated |
+| Nix unstable | `2026.12.12` | ✅ latest |
+| Void | `2026.12.06` | ⚠️ outdated |
+| Alpine edge | `2026.12.12` | ✅ latest |
+| openSUSE Tumbleweed | `2026.12.12` | ✅ latest |
+
 ## 改进这些数据
 
 yt-dlp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `yt-dlp` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -103,4 +122,4 @@ yt-dlp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:28:05Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T05:55:48Z._

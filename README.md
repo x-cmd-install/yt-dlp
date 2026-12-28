@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 218,675 · **Forks**: 19,406 · **Open issues**: 12,429 · **Contributors**: 1,541
+- **Stars**: 218,958 · **Forks**: 19,439 · **Open issues**: 12,432 · **Contributors**: 1,541
 
 ## Totals (cumulative)
 
-- **Releases**: 141 · **Merged PRs**: 3602 · **Open PRs**: 662 · **Closed issues**: 10338 · **Open issues**: 2091 · **Commits**: 24164
+- **Releases**: 141 · **Merged PRs**: 3602 · **Open PRs**: 663 · **Closed issues**: 10338 · **Open issues**: 2094 · **Commits**: 24164
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 47 | 23 | 60 | 33 | 69 |
-| last60d | 2026-10-28 | 3 | 84 | 44 | 142 | 72 | 138 |
-| 90d | 2026-09-28 | 5 | 128 | 71 | 211 | 106 | 175 |
-| last180d | 2026-06-30 | 7 | 222 | 124 | 505 | 238 | 259 |
-| 360d | 2026-01-01 | 15 | 445 | 270 | 1298 | 484 | 536 |
-| last720d | 2025-01-06 | 41 | 1119 | 452 | 3179 | 900 | 1240 |
+| 30d | 2026-11-28 | 2 | 47 | 23 | 58 | 34 | 69 |
+| last60d | 2026-10-29 | 3 | 82 | 45 | 139 | 75 | 138 |
+| 90d | 2026-09-29 | 5 | 128 | 72 | 211 | 107 | 175 |
+| last180d | 2026-07-01 | 7 | 221 | 124 | 502 | 239 | 259 |
+| 360d | 2026-01-02 | 15 | 444 | 271 | 1294 | 486 | 536 |
+| last720d | 2025-01-07 | 41 | 1118 | 452 | 3175 | 901 | 1240 |
 
 ## Release assets
 
@@ -94,6 +94,25 @@ Lowest-scoring checks:
 | [yt-dlp_x86.exe](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_x86.exe) | 17.8 MiB | `other` |
 | [_update_spec](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/_update_spec) | 2.7 KiB | `other` |
 
+## Distribution status
+
+Reported by **270** distros on [repology.org](https://repology.org/project/yt-dlp). **90** are ✅ on the latest upstream release, **144** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2026.12.12` | ✅ latest |
+| Debian 14 | `2026.12.12` | ✅ latest |
+| Debian 13 | `2025.04.30` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2026.03.17` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2024.04.09` | ⚠️ outdated |
+| Arch | `2026.12.12` | ✅ latest |
+| Homebrew | `2026.12.12` | ✅ latest |
+| Fedora rawhide | `2026.10.21` | ⚠️ outdated |
+| Nix unstable | `2026.12.12` | ✅ latest |
+| Void | `2026.12.06` | ⚠️ outdated |
+| Alpine edge | `2026.12.12` | ✅ latest |
+| openSUSE Tumbleweed | `2026.12.12` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for yt-dlp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `yt-dlp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +122,4 @@ Install metadata for yt-dlp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:28:04Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T05:55:48Z._
