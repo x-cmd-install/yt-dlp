@@ -1,3 +1,16 @@
+- repo: raspbian_testing
+  subrepo: main
+  srcname: yt-dlp
+  binnames:
+    - yt-dlp
+  visiblename: yt-dlp
+  version: 2026.12.12
+  origversion: 2026.12.12-1
+  status: newest
+  maintainers:
+    - unit193@debian.org
+  categories:
+    - misc
 - repo: aerynos
   srcname: yt-dlp
   visiblename: yt-dlp
@@ -7,30 +20,6 @@
   summary: yt-dlp is a feature-rich command-line audio/video downloader with support for thousands of sites
   licenses:
     - Unlicense
-- repo: chimera
-  subrepo: main
-  srcname: yt-dlp
-  binname: yt-dlp-man
-  visiblename: yt-dlp-man
-  version: 2026.12.12
-  origversion: 2026.12.12-r1
-  status: newest
-  summary: CLI program to download videos from YouTube and other sites (manual pages)
-  licenses:
-    - Unlicense
-- repo: alpine_edge
-  subrepo: community
-  srcname: yt-dlp
-  binname: yt-dlp-fish-completion
-  visiblename: yt-dlp-fish-completion
-  version: 2026.12.12
-  origversion: 2026.12.12-r3
-  status: newest
-  summary: Fish completions for yt-dlp
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - Unlicense
 - repo: alpine_3_24
   subrepo: community
   srcname: yt-dlp
@@ -274,6 +263,19 @@
   origversion: 2026.12.12-r3
   status: newest
   summary: Command-line program to download videos from YouTube (documentation)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - Unlicense
+- repo: alpine_edge
+  subrepo: community
+  srcname: yt-dlp
+  binname: yt-dlp-fish-completion
+  visiblename: yt-dlp-fish-completion
+  version: 2026.12.12
+  origversion: 2026.12.12-r3
+  status: newest
+  summary: Fish completions for yt-dlp
   maintainers:
     - achill@achill.org
   licenses:
@@ -423,6 +425,17 @@
   origversion: 2026.12.12-r1
   status: newest
   summary: CLI program to download videos from YouTube and other sites (fish completions)
+  licenses:
+    - Unlicense
+- repo: chimera
+  subrepo: main
+  srcname: yt-dlp
+  binname: yt-dlp-man
+  visiblename: yt-dlp-man
+  version: 2026.12.12
+  origversion: 2026.12.12-r1
+  status: newest
+  summary: CLI program to download videos from YouTube and other sites (manual pages)
   licenses:
     - Unlicense
 - repo: chimera
@@ -583,19 +596,6 @@
     - Unlicense
   categories:
     - Unspecified
-- repo: kaos
-  subrepo: main
-  srcname: yt-dlp
-  binname: yt-dlp
-  visiblename: yt-dlp
-  version: 2026.12.12
-  origversion: 2026.12.12-1
-  status: newest
-  summary: Command-line program to download videos from YouTube.com and other video sites
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - custom
 - repo: fedora_45
   subrepo: release
   srcname: yt-dlp
@@ -628,19 +628,6 @@
     - Unlicense
   categories:
     - Unspecified
-- repo: raspbian_testing
-  subrepo: main
-  srcname: yt-dlp
-  binnames:
-    - yt-dlp
-  visiblename: yt-dlp
-  version: 2026.12.12
-  origversion: 2026.12.12-1
-  status: newest
-  maintainers:
-    - unit193@debian.org
-  categories:
-    - misc
 - repo: fedora_rawhide
   subrepo: development
   srcname: yt-dlp
@@ -750,6 +737,19 @@
     - unit193@debian.org
   categories:
     - misc
+- repo: kaos
+  subrepo: main
+  srcname: yt-dlp
+  binname: yt-dlp
+  visiblename: yt-dlp
+  version: 2026.12.12
+  origversion: 2026.12.12-1
+  status: newest
+  summary: Command-line program to download videos from YouTube.com and other video sites
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - custom
 - repo: kiss_community
   subrepo: community
   srcname: yt-dlp
@@ -798,6 +798,16 @@
     - Unlicense
   categories:
     - net-misc
+- repo: msys2_clangarm64
+  srcname: mingw-w64-yt-dlp
+  binname: mingw-w64-clang-aarch64-yt-dlp
+  visiblename: mingw-w64-clang-aarch64-yt-dlp
+  version: 2026.12.12
+  origversion: 2026.12.12-1
+  status: newest
+  summary: A youtube-dl fork with additional features and fixes (mingw-w64)
+  licenses:
+    - spdx:Unlicense
 - repo: macports
   srcname: net/youtube-dl
   binname: yt-dlp
@@ -915,16 +925,6 @@
   summary: A youtube-dl fork with additional features and fixes (mingw-w64)
   licenses:
     - spdx:Unlicense
-- repo: msys2_clangarm64
-  srcname: mingw-w64-yt-dlp
-  binname: mingw-w64-clang-aarch64-yt-dlp
-  visiblename: mingw-w64-clang-aarch64-yt-dlp
-  version: 2026.12.12
-  origversion: 2026.12.12-1
-  status: newest
-  summary: A youtube-dl fork with additional features and fixes (mingw-w64)
-  licenses:
-    - spdx:Unlicense
 - repo: msys2_ucrt64
   srcname: mingw-w64-yt-dlp
   binname: mingw-w64-ucrt-x86_64-yt-dlp
@@ -997,6 +997,118 @@
     - git@evy.pink
   licenses:
     - Unlicense
+- repo: nix_stable_26_05
+  srcname: python314Packages.yt-dlp
+  visiblename: yt-dlp
+  version: 2026.12.12
+  origversion: null
+  status: newest
+  summary: Feature-rich command-line audio/video downloader
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - git@evy.pink
+  licenses:
+    - Unlicense
+  categories:
+    - python314Packages
+- repo: nix_stable_26_05
+  srcname: python314Packages.yt-dlp-light
+  visiblename: yt-dlp
+  version: 2026.12.12
+  origversion: null
+  status: newest
+  summary: Feature-rich command-line audio/video downloader
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - git@evy.pink
+  licenses:
+    - Unlicense
+  categories:
+    - python314Packages
+- repo: nix_stable_26_05
+  srcname: python313Packages.yt-dlp
+  visiblename: yt-dlp
+  version: 2026.12.12
+  origversion: null
+  status: newest
+  summary: Feature-rich command-line audio/video downloader
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - git@evy.pink
+  licenses:
+    - Unlicense
+  categories:
+    - python313Packages
+- repo: nix_stable_26_05
+  srcname: python313Packages.yt-dlp-light
+  visiblename: yt-dlp
+  version: 2026.12.12
+  origversion: null
+  status: newest
+  summary: Feature-rich command-line audio/video downloader
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - git@evy.pink
+  licenses:
+    - Unlicense
+  categories:
+    - python313Packages
+- repo: nix_stable_26_11
+  srcname: python314Packages.yt-dlp
+  visiblename: yt-dlp
+  version: 2026.12.12
+  origversion: null
+  status: newest
+  summary: Feature-rich command-line audio/video downloader
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - git@evy.pink
+  licenses:
+    - Unlicense
+  categories:
+    - python314Packages
+- repo: nix_stable_26_11
+  srcname: python314Packages.yt-dlp-light
+  visiblename: yt-dlp
+  version: 2026.12.12
+  origversion: null
+  status: newest
+  summary: Feature-rich command-line audio/video downloader
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - git@evy.pink
+  licenses:
+    - Unlicense
+  categories:
+    - python314Packages
+- repo: nix_stable_26_11
+  srcname: python313Packages.yt-dlp
+  visiblename: yt-dlp
+  version: 2026.12.12
+  origversion: null
+  status: newest
+  summary: Feature-rich command-line audio/video downloader
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - git@evy.pink
+  licenses:
+    - Unlicense
+  categories:
+    - python313Packages
+- repo: nix_stable_26_11
+  srcname: python313Packages.yt-dlp-light
+  visiblename: yt-dlp
+  version: 2026.12.12
+  origversion: null
+  status: newest
+  summary: Feature-rich command-line audio/video downloader
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - git@evy.pink
+  licenses:
+    - Unlicense
+  categories:
+    - python313Packages
 - repo: nix_stable_26_11
   srcname: yt-dlp
   visiblename: yt-dlp
@@ -1009,118 +1121,6 @@
     - git@evy.pink
   licenses:
     - Unlicense
-- repo: nix_stable_26_05
-  srcname: python313Packages.yt-dlp
-  visiblename: yt-dlp
-  version: 2026.12.12
-  origversion: null
-  status: newest
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - git@evy.pink
-  licenses:
-    - Unlicense
-  categories:
-    - python313Packages
-- repo: nix_stable_26_05
-  srcname: python313Packages.yt-dlp-light
-  visiblename: yt-dlp
-  version: 2026.12.12
-  origversion: null
-  status: newest
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - git@evy.pink
-  licenses:
-    - Unlicense
-  categories:
-    - python313Packages
-- repo: nix_stable_26_05
-  srcname: python314Packages.yt-dlp
-  visiblename: yt-dlp
-  version: 2026.12.12
-  origversion: null
-  status: newest
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - git@evy.pink
-  licenses:
-    - Unlicense
-  categories:
-    - python314Packages
-- repo: nix_stable_26_05
-  srcname: python314Packages.yt-dlp-light
-  visiblename: yt-dlp
-  version: 2026.12.12
-  origversion: null
-  status: newest
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - git@evy.pink
-  licenses:
-    - Unlicense
-  categories:
-    - python314Packages
-- repo: nix_stable_26_11
-  srcname: python314Packages.yt-dlp
-  visiblename: yt-dlp
-  version: 2026.12.12
-  origversion: null
-  status: newest
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - git@evy.pink
-  licenses:
-    - Unlicense
-  categories:
-    - python314Packages
-- repo: nix_stable_26_11
-  srcname: python314Packages.yt-dlp-light
-  visiblename: yt-dlp
-  version: 2026.12.12
-  origversion: null
-  status: newest
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - git@evy.pink
-  licenses:
-    - Unlicense
-  categories:
-    - python314Packages
-- repo: nix_stable_26_11
-  srcname: python313Packages.yt-dlp
-  visiblename: yt-dlp
-  version: 2026.12.12
-  origversion: null
-  status: newest
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - git@evy.pink
-  licenses:
-    - Unlicense
-  categories:
-    - python313Packages
-- repo: nix_stable_26_11
-  srcname: python313Packages.yt-dlp-light
-  visiblename: yt-dlp
-  version: 2026.12.12
-  origversion: null
-  status: newest
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - git@evy.pink
-  licenses:
-    - Unlicense
-  categories:
-    - python313Packages
 - repo: nix_stable_26_11
   srcname: yt-dlp-light
   visiblename: yt-dlp
@@ -1688,18 +1688,6 @@
     - Unlicense
   categories:
     - Unspecified
-- repo: vaur
-  srcname: yt-dlp-git
-  binname: yt-dlp-git
-  visiblename: yt-dlp-git
-  version: 2026.03.03.r6.g3e36cf9
-  origversion: 2026.03.03.r6.g3e36cf9-1
-  status: rolling
-  summary: A youtube-dl fork with additional features and fixes (git)
-  maintainers:
-    - katt@aur
-  licenses:
-    - Unlicense
 - repo: ubuntu_26_04_backports
   subrepo: resolute-backports/universe
   srcname: yt-dlp
@@ -1740,6 +1728,18 @@
   categories:
     - universe/misc
 - repo: vaur
+  srcname: yt-dlp-git
+  binname: yt-dlp-git
+  visiblename: yt-dlp-git
+  version: 2026.03.03.r6.g3e36cf9
+  origversion: 2026.03.03.r6.g3e36cf9-1
+  status: rolling
+  summary: A youtube-dl fork with additional features and fixes (git)
+  maintainers:
+    - katt@aur
+  licenses:
+    - Unlicense
+- repo: vaur
   srcname: yt-dlp-nightly-bin
   binname: yt-dlp-nightly-bin
   visiblename: yt-dlp-nightly-bin
@@ -1756,9 +1756,9 @@
   srcname: yt-dlp
   binname: python3-youtube-dl
   visiblename: python3-youtube-dl
-  version: 2026.12.06
-  origversion: 2026.12.06_1
-  status: outdated
+  version: 2026.12.12
+  origversion: 2026.12.12_1
+  status: newest
   summary: CLI program to download videos from YouTube and other sites (transitional dummy package)
   maintainers:
     - void@placeviolette.net
@@ -1769,9 +1769,9 @@
   srcname: yt-dlp
   binname: youtube-dl
   visiblename: youtube-dl
-  version: 2026.12.06
-  origversion: 2026.12.06_1
-  status: outdated
+  version: 2026.12.12
+  origversion: 2026.12.12_1
+  status: newest
   summary: CLI program to download videos from YouTube and other sites (transitional compatibility package)
   maintainers:
     - void@placeviolette.net
@@ -1782,9 +1782,9 @@
   srcname: yt-dlp
   binname: yt-dlp
   visiblename: yt-dlp
-  version: 2026.12.06
-  origversion: 2026.12.06_1
-  status: outdated
+  version: 2026.12.12
+  origversion: 2026.12.12_1
+  status: newest
   summary: CLI program to download videos from YouTube and other sites
   maintainers:
     - void@placeviolette.net
@@ -1800,17 +1800,16 @@
   summary: A youtube-dl fork with additional features and fixes
   maintainers:
     - wonkru-dev@proton.me
-- repo: alpine_3_18
-  subrepo: community
+- repo: nix_stable_25_11
   srcname: yt-dlp
-  binname: yt-dlp-fish-completion
-  visiblename: yt-dlp-fish-completion
-  version: 2023.11.14
-  origversion: 2023.11.14-r0
+  visiblename: yt-dlp
+  version: 2026.06.09
+  origversion: null
   status: outdated
-  summary: Fish completions for yt-dlp
+  summary: Feature-rich command-line audio/video downloader
   maintainers:
-    - lauren@selfisekai.rocks
+    - sandro.jaeckel@gmail.com
+    - flameflag@github
   licenses:
     - Unlicense
   vulnerable: true
@@ -1879,6 +1878,20 @@
   origversion: 2023.11.14-r0
   status: outdated
   summary: Command-line program to download videos from YouTube (documentation)
+  maintainers:
+    - lauren@selfisekai.rocks
+  licenses:
+    - Unlicense
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: community
+  srcname: yt-dlp
+  binname: yt-dlp-fish-completion
+  visiblename: yt-dlp-fish-completion
+  version: 2023.11.14
+  origversion: 2023.11.14-r0
+  status: outdated
+  summary: Fish completions for yt-dlp
   maintainers:
     - lauren@selfisekai.rocks
   licenses:
@@ -2401,6 +2414,20 @@
   licenses:
     - Unlicense
   vulnerable: true
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: yt-dlp
+  binnames:
+    - yt-dlp
+  visiblename: yt-dlp
+  version: 2026.03.17
+  origversion: 2026.03.17-1
+  status: outdated
+  maintainers:
+    - unit193@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
 - repo: debian_12
   subrepo: bookworm/main
   srcname: yt-dlp
@@ -2442,6 +2469,19 @@
     - unit193@debian.org
   categories:
     - misc
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: yt-dlp-light
+  visiblename: yt-dlp
+  version: 2026.06.09
+  origversion: null
+  status: outdated
+  summary: Feature-rich command-line audio/video downloader
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - flameflag@github
+  licenses:
+    - Unlicense
   vulnerable: true
 - repo: deepin_25
   subrepo: community
@@ -2607,6 +2647,19 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/backports
+  srcname: yt-dlp
+  visiblename: yt-dlp
+  version: 2025.03.27
+  origversion: 2025.03.27-bp156.2.7.1
+  status: legacy
+  summary: Enhanced fork of youtube-dl, a video site downloader for offline watching
+  licenses:
+    - CC-BY-SA-3.0 AND SUSE-Public-Domain
+  categories:
+    - Productivity/Networking/Web/Utilities
+  vulnerable: true
 - repo: liguros_stable
   srcname: net-misc/yt-dlp
   visiblename: net-misc/yt-dlp
@@ -2694,6 +2747,19 @@
     - Unlicense
   categories:
     - Video/Players
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: yt-dlp-light
+  visiblename: yt-dlp
+  version: 2025.11.12
+  origversion: null
+  status: outdated
+  summary: Feature-rich command-line audio/video downloader
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - flameflag@github
+  licenses:
+    - Unlicense
   vulnerable: true
 - repo: mx_21
   subrepo: main
@@ -2860,55 +2926,33 @@
   licenses:
     - Unlicense
   vulnerable: true
-- repo: nix_stable_25_05
-  srcname: yt-dlp-light
-  visiblename: yt-dlp
-  version: 2025.11.12
-  origversion: null
-  status: outdated
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - flameflag@github
-  licenses:
-    - Unlicense
-  vulnerable: true
-- repo: nix_stable_25_11
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: yt-dlp
+  binnames:
+    - yt-dlp
   visiblename: yt-dlp
-  version: 2026.06.09
-  origversion: null
-  status: outdated
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - flameflag@github
-  licenses:
-    - Unlicense
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: yt-dlp-light
-  visiblename: yt-dlp
-  version: 2026.06.09
-  origversion: null
-  status: outdated
-  summary: Feature-rich command-line audio/video downloader
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - flameflag@github
-  licenses:
-    - Unlicense
-  vulnerable: true
-- repo: slackbuilds
-  srcname: network/yt-dlp
-  visiblename: network/yt-dlp
-  version: 2025.10.14
-  origversion: null
+  version: 2025.04.30
+  origversion: 2025.04.30-1
   status: outdated
   maintainers:
-    - urchlay@slackware.uk
+    - unit193@debian.org
   categories:
-    - network
+    - web
+  vulnerable: true
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: yt-dlp
+  binnames:
+    - yt-dlp
+  visiblename: yt-dlp
+  version: 2025.09.23
+  origversion: 2025.09.23-1
+  status: outdated
+  maintainers:
+    - unit193@debian.org
+  categories:
+    - universe/misc
   vulnerable: true
 - repo: openindiana
   subrepo: hipster
@@ -2921,19 +2965,6 @@
   summary: A feature-rich command-line audio/video downloader
   categories:
     - Applications/Sound and Video
-  vulnerable: true
-- repo: terra_40
-  srcname: yt-dlp-git
-  binname: yt-dlp-git-fish-completion
-  visiblename: yt-dlp-git-fish-completion
-  version: 2025.06.12.232741
-  origversion: 2025.06.12.232741-1.fc40
-  status: outdated
-  summary: Fish completion for yt-dlp-git
-  licenses:
-    - Unlicense
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: openmandriva_6_0
   subrepo: main/release
@@ -3019,37 +3050,6 @@
     - CC-BY-SA-3.0 AND SUSE-Public-Domain
   categories:
     - Productivity/Networking/Web/Utilities
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/backports
-  srcname: yt-dlp
-  visiblename: yt-dlp
-  version: 2025.03.27
-  origversion: 2025.03.27-bp156.2.7.1
-  status: legacy
-  summary: Enhanced fork of youtube-dl, a video site downloader for offline watching
-  licenses:
-    - CC-BY-SA-3.0 AND SUSE-Public-Domain
-  categories:
-    - Productivity/Networking/Web/Utilities
-  vulnerable: true
-- repo: rosa_2019_1
-  subrepo: main/release
-  srcname: yt-dlp
-  binnames:
-    - yt-dlp
-    - python3-yt-dlp
-  visiblename: yt-dlp
-  version: 2025.10.14
-  origversion: 2025.10.14-2
-  status: outdated
-  summary: Small command-line program to download videos and audio from different websites
-  maintainers:
-    - a.proklov@rosa.ru
-  licenses:
-    - Public Domain and GPLv2+
-  categories:
-    - Video
   vulnerable: true
 - repo: openwrt_23_05_x86_64
   subrepo: packages
@@ -3144,20 +3144,6 @@
   categories:
     - net
   vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: yt-dlp
-  binnames:
-    - yt-dlp
-  visiblename: yt-dlp
-  version: 2025.04.30
-  origversion: 2025.04.30-1
-  status: outdated
-  maintainers:
-    - unit193@debian.org
-  categories:
-    - web
-  vulnerable: true
 - repo: raspbian_oldstable
   subrepo: main
   srcname: yt-dlp
@@ -3186,6 +3172,24 @@
   categories:
     - misc
   vulnerable: true
+- repo: rosa_2019_1
+  subrepo: main/release
+  srcname: yt-dlp
+  binnames:
+    - yt-dlp
+    - python3-yt-dlp
+  visiblename: yt-dlp
+  version: 2025.10.14
+  origversion: 2025.10.14-2
+  status: outdated
+  summary: Small command-line program to download videos and audio from different websites
+  maintainers:
+    - a.proklov@rosa.ru
+  licenses:
+    - Public Domain and GPLv2+
+  categories:
+    - Video
+  vulnerable: true
 - repo: rosa_13
   subrepo: main/release
   srcname: yt-dlp
@@ -3203,6 +3207,17 @@
     - Public Domain and GPLv2+
   categories:
     - Video
+  vulnerable: true
+- repo: slackbuilds
+  srcname: network/yt-dlp
+  visiblename: network/yt-dlp
+  version: 2025.10.14
+  origversion: null
+  status: outdated
+  maintainers:
+    - urchlay@slackware.uk
+  categories:
+    - network
   vulnerable: true
 - repo: spack
   srcname: py-yt-dlp
@@ -3288,6 +3303,19 @@
   origversion: 2025.06.12.232741-1.fc40
   status: outdated
   summary: Bash completion for yt-dlp
+  licenses:
+    - Unlicense
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: terra_40
+  srcname: yt-dlp-git
+  binname: yt-dlp-git-fish-completion
+  visiblename: yt-dlp-git-fish-completion
+  version: 2025.06.12.232741
+  origversion: 2025.06.12.232741-1.fc40
+  status: outdated
+  summary: Fish completion for yt-dlp-git
   licenses:
     - Unlicense
   categories:
@@ -3548,34 +3576,6 @@
   visiblename: yt-dlp
   version: 2025.03.27
   origversion: 2025.03.27-1
-  status: outdated
-  maintainers:
-    - unit193@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: yt-dlp
-  binnames:
-    - yt-dlp
-  visiblename: yt-dlp
-  version: 2025.09.23
-  origversion: 2025.09.23-1
-  status: outdated
-  maintainers:
-    - unit193@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: yt-dlp
-  binnames:
-    - yt-dlp
-  visiblename: yt-dlp
-  version: 2026.03.17
-  origversion: 2026.03.17-1
   status: outdated
   maintainers:
     - unit193@debian.org
